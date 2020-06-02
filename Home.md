@@ -2,7 +2,7 @@ Welcome to the projeto-curso-git wiki!
 
 Baixei o git e criei o repositório localmente.
 Criei um arquivo index.html
-Usei comandos Unix para criar o repositório
+Usei comandos Unix para criar o repositório/n
 1 mkdir projeto-curso-git
 2 cd projeto-curso-git
 3 git init
@@ -19,5 +19,5 @@ Usei comandos Unix para criar o repositório
 14 git log
 15 
 
-
+Em clone ou download está o endereço https://github.com/gvbranco/projeto-curso-git.git
 Acessei o hub e criei o repositório remotamente.
